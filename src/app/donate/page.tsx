@@ -19,9 +19,9 @@ const DonatePage = () => {
           <h3 className="text-2xl font-bold text-gray-800">Other Ways to Give</h3>
           <p className="mt-4 text-lg text-gray-600">You can also give in person during our weekly services or mail a check to:</p>
           <div className="mt-4 text-lg text-gray-600">
-            <p className="font-bold">ChurchName</p>
-            <p>123 Main Street</p>
-            <p>Anytown, USA 12345</p>
+            <p className="font-bold">Gloria Dei Lutheran Church</p>
+            <p>108 Brown St</p>
+            <p>Tecumseh, MI 49286</p>
           </div>
         </div>
       </div>
